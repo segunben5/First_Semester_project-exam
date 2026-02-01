@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+body {
+  background: #0b0e1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.calc {
+  background: #15182a;
+  padding: 18px;
+  border-radius: 16px;
+  width: 300px;
+}
+
+.display {
+  height: 42px;
+  border-radius: 14px;
+  background: #3b3f6b;
+  margin-bottom: 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+button {
+  height: 38px;
+  border-radius: 18px;
+  border: none;
+  background: #2a2d3e;
+  color: #fff;
+  font-size: 15px;
+}
+
+.op {
+  background: #f5a623;
+  color: #fff;
+}
+
+.eq {
+  background: #3a3d52;
+}
